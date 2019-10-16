@@ -1,0 +1,1 @@
+![](http://www.mctc.edu/wp-content/uploads/2017/02/MCTC-Logo-White.png)
